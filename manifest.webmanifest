@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Abastecimento de Loja",
+  "short_name": "Abastecimento",
+  "description": "Listas e acompanhamento de abastecimento da loja.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/matheus13757vd-hub/icone/main/icone-abastecimento.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/matheus13757vd-hub/icone/main/icone-abastecimento.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
